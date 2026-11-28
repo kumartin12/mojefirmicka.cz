@@ -1,6 +1,6 @@
 {
- "verze": "1.13.9",
+ "verze": "1.13.10",
  "datum": "2026-11-28",
- "novinky": "Hlídaná složka pro přijaté faktury (ISDOC i PDF) a PDF faktury uložené u přijaté faktury.",
+ "novinky": "Hledání při psaní i v zakázkách a adresáři.",
  "odkaz": "https://mojefirmicka.cz/stahnout.html"
 }
