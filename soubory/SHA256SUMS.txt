@@ -1,3 +1,0 @@
-042e76170a1c9f47d0e9d9efaf14c270a28b4479c88e00d33a06aa09f09b0846  Firmicka-Setup-1.13.8.exe
-117fa8fc34b1c6af6f3e0b4b92aa31ff00cc9516f523d89097f57e0f219aa493  Firmicka-1.13.8-windows-portable.zip
-bc05aaae787b9285fdceb43e78b3ffc36d86e60608e34d90ee9a9271c265c3d7  Firmicka-1.13.8-linux-mac.zip
