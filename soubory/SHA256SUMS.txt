@@ -1,3 +1,0 @@
-92fcafad6f28ecc53dae48019ee286a517450e0078263bf1094b9dd32a183644  Firmicka-Setup-1.13.10.exe
-11fafc1d9a2049cc7a136a26e6118daa4f545abd3f8e1ca377a3adfc48302e75  Firmicka-1.13.10-windows-portable.zip
-fc86dac006874bc8c898064a854bd94612b615ba88a7b1e4f72729a3d41b9c91  Firmicka-1.13.10-linux-mac.zip
