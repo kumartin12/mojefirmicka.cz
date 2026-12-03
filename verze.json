@@ -1,6 +1,6 @@
 {
- "verze": "1.14.7",
- "datum": "2026-12-02",
- "novinky": "Opravy z betatestu: převod faktur se zálohami, hlídaná složka, rychlejší Přehled.",
+ "verze": "1.14.8",
+ "datum": "2026-12-03",
+ "novinky": "Spuštění hned po zapnutí počítače i bez přihlášení, mazání uživatelů založených omylem.",
  "odkaz": "https://mojefirmicka.cz/stahnout.html"
 }
