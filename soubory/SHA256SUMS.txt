@@ -1,0 +1,3 @@
+3c01619c8f65e1eb85b2b2c924432fe7d56b9c1a4926aaa8ed41dfdc74102fc9  Firmicka-Setup-1.14.10.exe
+29941b1ca81f453d69989c6ffd3a20ef2eb7049a5e73636bae6c43b5560e2a77  Firmicka-1.14.10-windows-portable.zip
+cb0f7a4e7f8d776e66b6cbb5402d65c36c1dfa81f81f42583206eba74c7f4e97  Firmicka-1.14.10-linux-mac.zip
