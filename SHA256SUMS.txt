@@ -1,6 +1,0 @@
-ccb11b8353a28c860cc8173cebc04b90425c47ec4cb5b72b8c56d229f8082e42  Firmicka-Setup-1.14.12.exe
-890e7f5a380bc1c67d01c9066ac55f3573857a2993be5e6955233d947ed5db1c  Firmicka-1.14.12-windows-portable.zip
-1a52f68eb8fcb33536f15402c2dbc4e49bee596c3d334b4607f0d5ce3b32961a  Firmicka-1.14.12-linux-mac.zip
-c7daddb89981a2438a00c2fcea40b682b0fdddd0384f1553754acceae3133feb  FirmickaKasa-Setup-0.4.2.exe
-20936f5af618088bb6a166d672d6559b24eb686d120f74ec60fa9fcefb70a7ac  FirmickaKasa-0.4.2-windows-portable.zip
-82c6ead1d4544b345ccc1661842caf6e1dfe9054955270fd6117f693aeb1af90  FirmickaKasa-0.4.2-linux-mac.zip
