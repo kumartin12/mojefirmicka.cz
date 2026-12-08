@@ -41,9 +41,17 @@
     t.tabIndex = i ? -1 : 0;
   });
   // přednačíst ostatní snímky, ať přepínání neblikne
-  if (img) window.addEventListener("load", function () {
+  // přednačíst až když se uživatel k prohlídce dostane (šetří data na mobilu)
+  var tabsEl = document.querySelector(".tabs"), preloaded = false;
+  function preload() {
+    if (preloaded) return; preloaded = true;
     tabs.forEach(function (t) { new Image().src = "img/" + t.dataset.shot + (isDark() ? "-dark" : "") + ".webp"; });
-  });
+  }
+  if (img && tabsEl) {
+    tabsEl.addEventListener("pointerenter", preload); tabsEl.addEventListener("focusin", preload);
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (e, o) {
+      if (e[0].isIntersecting) { preload(); o.disconnect(); } }).observe(tabsEl);
+  }
   window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", syncTour);
   syncTour();
 
