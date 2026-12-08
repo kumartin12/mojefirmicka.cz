@@ -12,14 +12,14 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="styles.css?v=20261121b">
+<link rel="stylesheet" href="styles.css?v=20261208u">
 <script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="./"><img src="icon.svg" alt="">Firmička</a>
+    <nav class="apps" aria-label="Naše programy"><a class="app" href="./" aria-current="true"><img src="icon.svg" alt=""><b>Firmička</b><span>faktury, sklad, zakázky</span></a><a class="app" href="kasa.html"><img src="img/kasa-icon.svg" alt=""><b>Kasa</b><span>jednoduchá pokladna</span></a></nav>
     <nav>
       <a href="#prohlidka">Prohlídka</a>
       <a href="#co-umi">Co umí</a>
@@ -45,8 +45,8 @@
       <div class="os" aria-label="Funguje na Windows, Macu a Linuxu">
         <span class="os-lbl">Funguje na</span>
         <a class="os-chip" href="stahnout.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><b>Windows</b><span>10 a 11</span></a>
-        <a class="os-chip" href="stahnout.html#navod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M2.5 19h19l-1.5-4h-16z"/></svg><b>iMac a MacBook</b><span>macOS</span></a>
-        <a class="os-chip" href="stahnout.html#navod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M12 15h5"/></svg><b>Linux</b></a>
+        <a class="os-chip" href="stahnout.html#navod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M2.5 19h19l-1.5-4h-16z"/></svg><b>Mac</b><span>macOS</span></a>
+        <a class="os-chip" href="stahnout.html#navod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M12 15h5"/></svg><b>Linux</b><span>Ubuntu, Mint</span></a>
       </div>
       <div class="cta">
         <a class="btn primary" href="stahnout.html">
@@ -207,7 +207,24 @@
   </div>
 </section>
 
-<section class="sec band" id="jak">
+<section class="sec band" id="kasa">
+  <div class="wrap split">
+    <div class="sec-head">
+      <p class="eyebrow">Novinka · Firmička Kasa</p>
+      <h2>Potřebujete jen pokladnu?</h2>
+      <p>Pro kavárnu, stánek, kadeřnictví nebo malou prodejnu je tu <strong>Firmička Kasa</strong> – samostatná jednoduchá pokladna. Rychlé položky, hotově, kartou i QR, EET 2.0, slevy, storno, prodavači s PINem, uzávěrka a export tržeb do Pohody a Money.</p>
+      <p>Po dobu testování je zdarma a bez licence.</p>
+      <div class="cta"><a class="btn primary" href="kasa.html">Prohlédnout Kasu</a><a class="btn ghost" href="kasa.html#stahnout">Stáhnout</a></div>
+    </div>
+    <a class="win" href="kasa.html" style="text-decoration:none;color:inherit">
+      <div class="bar"><i></i><i></i><i></i><span>Firmička Kasa · Prodej</span></div>
+      <img class="shot-light" src="img/kasa-prodej.webp" width="1360" height="850" alt="Prodej ve Firmičce Kase" loading="lazy">
+      <img class="shot-dark" src="img/kasa-prodej-dark.webp" width="1360" height="850" alt="Prodej ve Firmičce Kase v tmavém režimu" loading="lazy">
+    </a>
+  </div>
+</section>
+
+<section class="sec" id="jak">
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">Jak vyzkoušet</p>
@@ -235,7 +252,7 @@
 <section class="sec dl" id="stahnout">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Ve vývoji · verze 1.14.10 · 7. 12. 2026</p>
+      <p class="eyebrow">Ve vývoji · verze 1.14.12 · 8. 12. 2026</p>
       <h2>Stáhnout Firmičku</h2>
       <p>Když si nejste jistí, berte instalátor pro Windows. Návod k instalaci a přehled novinek najdete na <a href="stahnout.html" style="color:#fff">stránce ke stažení</a>.</p>
     </div>
@@ -243,21 +260,21 @@
       <div class="file main">
         <span class="rec">Doporučeno</span>
         <h3>Windows instalátor</h3>
-        <span class="meta">Firmicka-Setup-1.14.10.exe · 17,0 MB</span>
+        <span class="meta">Firmicka-Setup-1.14.12.exe · 17,1 MB</span>
         <p>Windows 10 a 11. Vytvoří zástupce na ploše a v nabídce Start a sám dělá denní zálohy.</p>
-        <a class="btn primary" href="soubory/Firmicka-Setup-1.14.10.exe" download>Stáhnout .exe</a>
+        <a class="btn primary" href="soubory/Firmicka-Setup-1.14.12.exe" download>Stáhnout .exe</a>
       </div>
       <div class="file">
         <h3>Windows bez instalace</h3>
-        <span class="meta">Firmicka-1.14.10-windows-portable.zip · 22,3 MB</span>
+        <span class="meta">Firmicka-1.14.12-windows-portable.zip · 22,4 MB</span>
         <p>Rozbalíte třeba na flashku a spustíte. Hodí se na počítače, kam nejde nic instalovat.</p>
-        <a class="btn ghost" href="soubory/Firmicka-1.14.10-windows-portable.zip" download>Stáhnout .zip</a>
+        <a class="btn ghost" href="soubory/Firmicka-1.14.12-windows-portable.zip" download>Stáhnout .zip</a>
       </div>
       <div class="file">
         <h3>Mac a Linux</h3>
-        <span class="meta">Firmicka-1.14.10-linux-mac.zip · 1,1 MB</span>
+        <span class="meta">Firmicka-1.14.12-linux-mac.zip · 1,1 MB</span>
         <p>Potřebuje Python 3.8 nebo novější. Postup najdete v návodu na stránce ke stažení.</p>
-        <a class="btn ghost" href="soubory/Firmicka-1.14.10-linux-mac.zip" download>Stáhnout .zip</a>
+        <a class="btn ghost" href="soubory/Firmicka-1.14.12-linux-mac.zip" download>Stáhnout .zip</a>
       </div>
     </div>
     <p class="note">Program zatím není digitálně podepsaný, proto Windows při prvním spuštění může ukázat modré okno „Systém Windows ochránil počítač“. Klikněte na „Další informace“ a pak na „Přesto spustit“.</p>
@@ -303,10 +320,11 @@
     <a href="soukromi.html">Ochrana osobních údajů</a>
     <a href="stahnout.html">Ke stažení</a>
     <a href="stahnout.html#novinky">Co je nového</a>
+    <a href="kasa.html">Firmička Kasa</a>
   </div>
 </footer>
 
 <dialog class="lb" id="lb"><button type="button" autofocus>Zavřít ✕</button><img alt=""><p></p></dialog>
-<script src="web.js?v=20261121b"></script>
+<script src="web.js?v=20261208k"></script>
 </body>
 </html>

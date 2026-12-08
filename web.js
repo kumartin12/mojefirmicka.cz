@@ -18,13 +18,14 @@
   var img = document.getElementById("tour-img"), cap = document.getElementById("tour-cap"), url = document.getElementById("tour-url");
   var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
   var current = tabs[0];
+  var tourEl = document.querySelector(".tour"), appName = (tourEl && tourEl.getAttribute("data-app")) || "Firmička";
   function syncTour() {
     if (!img || !current) return;
     var src = "img/" + current.dataset.shot + (isDark() ? "-dark" : "") + ".webp";
     if (img.getAttribute("src") !== src) img.setAttribute("src", src);
-    img.alt = current.querySelector("b").textContent + " ve Firmičce";
+    img.alt = current.querySelector("b").textContent + (appName === "Firmička" ? " ve Firmičce" : " – " + appName);
     cap.textContent = current.dataset.cap;
-    url.textContent = "Firmička · " + current.querySelector("b").textContent;
+    url.textContent = appName + " · " + current.querySelector("b").textContent;
   }
   tabs.forEach(function (t, i) {
     t.addEventListener("click", function () {
