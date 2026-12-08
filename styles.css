@@ -380,3 +380,9 @@ footer .brand img { width: 24px; height: 24px; }
 .mod .tag { text-transform: uppercase; font-size: 12px; }
 .hero .eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
 .hero .eyebrow .beta { margin-left: 0; }
+/* zbytek strojového písma pryč: „Funguje na“, lišta okna na snímcích, názvy souborů ke stažení */
+.os-lbl { font-family: var(--body); font-size: 13px; font-weight: 700; letter-spacing: .07em; }
+.win .bar span { font-family: var(--body); font-size: 12px; font-weight: 600; }
+.file .meta { font-family: var(--body); font-size: 13px; }
+.fmt code, .mod .tag, .num { font-family: var(--body); }
+.when { font-family: var(--body); font-weight: 600; }
