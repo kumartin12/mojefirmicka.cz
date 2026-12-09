@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://mojefirmicka.cz/ubytko.html">
+<title>MojeUbytko – program pro penziony a ubytování s EET 2.0 a Ubyportem</title>
+<meta name="description" content="Program pro penziony: obsazenost pokojů, rezervace, kniha hostů, Ubyport pro cizineckou policii, poplatek z pobytu, doklady a EET 2.0. Běží u vás, zdarma po dobu testování.">
+<meta property="og:title" content="MojeUbytko – program pro penziony s EET 2.0 a Ubyportem">
+<meta property="og:description" content="Obsazenost, kniha hostů, Ubyport, poplatek z pobytu a EET 2.0 v jednom programu, který běží u vás. Po dobu testování zdarma.">
+<meta property="og:image" content="https://mojefirmicka.cz/img/ubytko-obsazenost.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css?v=20261209a">
+<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MojeUbytko", "description": "Program pro penziony a menší ubytování: obsazenost pokojů, rezervace, kniha hostů, Ubyport, poplatek z pobytu, doklady s QR platbou, EET 2.0 a export pro účetní.", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11, macOS, Linux", "url": "https://mojefirmicka.cz/ubytko.html", "image": "https://mojefirmicka.cz/img/ubytko-obsazenost.webp", "inLanguage": "cs", "downloadUrl": "https://mojefirmicka.cz/ubytko.html#stahnout", "softwareVersion": "0.7.0"}</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <nav class="apps" aria-label="Naše programy"><a class="app" href="./"><img src="icon.svg" alt=""><b>Firmička</b><span>faktury, sklad, zakázky</span></a><a class="app" href="kasa.html"><img src="img/kasa-icon.svg" alt=""><b>Kasa</b><span>jednoduchá pokladna</span></a><a class="app" href="ubytko.html" aria-current="true"><img src="img/ubytko-icon.svg" alt=""><b>MojeUbytko</b><span>penziony a ubytování</span></a></nav>
+    <nav>
+      <a href="#prohlidka">Prohlídka</a>
+      <a href="#co-umi">Co umí</a>
+      <a href="#stahnout">Ke stažení</a>
+    </nav>
+    <button class="theme" type="button" aria-label="Přepnout světlý / tmavý vzhled" title="Světlý / tmavý vzhled">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <a class="btn primary small" href="#stahnout">Stáhnout</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Pro penziony, apartmány a menší hotely <span class="beta">zdarma po dobu testování</span></p>
+      <a class="eet-ready" href="#eet" title="Evidence tržeb podle zákona č. 180/2026 Sb."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><b>EET 2.0 ready</b><span>připraveno na evidenci tržeb od 1.&nbsp;1.&nbsp;2027</span></a>
+      <h1>MojeUbytko. <em>Penzion v jednom programu.</em></h1>
+      <p class="lead">Obsazenost pokojů, rezervace, kniha hostů, hlášení cizinců do Ubyportu, poplatek z pobytu a doklady za pobyt. Platby hotově a kartou pošle do EET, na konci měsíce připraví podklady pro účetní. Běží u vás v počítači na recepci, tablet se připojí přes místní síť.</p>
+      <div class="os" aria-label="Funguje na Windows, Macu a Linuxu">
+        <span class="os-lbl">Funguje na</span>
+        <a class="os-chip" href="#stahnout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><b>Windows</b><span>10 a 11</span></a>
+        <a class="os-chip" href="#stahnout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M2.5 19h19l-1.5-4h-16z"/></svg><b>Mac</b><span>macOS</span></a>
+        <a class="os-chip" href="#stahnout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M12 15h5"/></svg><b>Linux</b><span>Ubuntu, Mint</span></a>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="#stahnout">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg>
+          Stáhnout MojeUbytko zdarma
+        </a>
+        <a class="btn ghost" href="#prohlidka">Prohlédnout</a>
+      </div>
+      <ul class="facts">
+        <li>Zdarma po dobu testování</li>
+        <li>Bez registrace</li>
+        <li>Data hostů zůstávají u vás</li>
+      </ul>
+    </div>
+    <div class="hero-shot">
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>MojeUbytko · Obsazenost</span></div>
+        <img class="shot-light zoom" src="img/ubytko-obsazenost.webp" width="1360" height="850" alt="Obsazenost v MojeUbytku: pokoje v řádcích, dny ve sloupcích, barevné pruhy rezervací a ubytovaných hostů">
+        <img class="shot-dark zoom" src="img/ubytko-obsazenost-dark.webp" width="1360" height="850" alt="Obsazenost v MojeUbytku v tmavém režimu" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+<section class="eet-strip" id="eet">
+  <div class="wrap">
+    <p><b>EET 2.0 je v MojeUbytku hotové.</b> Od 1. 1. 2027 se evidují platby při osobním kontaktu – hotově, kartou, QR kódem na místě i poukazem.
+    Program tržbu pošle Finanční správě sám a potvrzovací kód dá na doklad. Platby převodem se neevidují. Když vypadne internet,
+    pracujete dál a tržby se odešlou dodatečně. Stačí nahrát pokladní certifikát z MOJE daně.</p>
+  </div>
+</section>
+
+<section class="sec band" id="prohlidka">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Prohlídka</p>
+      <h2>Podívejte se, jak to vypadá</h2>
+      <p>Skutečné obrazovky z MojeUbytka, ukázkový Penzion Pod Lesem. Kliknutím obrázek zvětšíte.</p>
+    </div>
+    <div class="tour" data-app="MojeUbytko">
+      <div class="tabs" role="tablist" aria-label="Části MojeUbytka">
+        <button class="tab" role="tab" aria-selected="true" data-shot="ubytko-obsazenost" data-cap="Obsazenost: pokoje a dny v jedné tabulce. Rezervace, ubytovaní a odjetí mají vlastní barvu, klepnutím na volný den založíte pobyt."><b>Obsazenost</b><span>Pokoje a dny na jedné obrazovce</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-shot="ubytko-pobyt" data-cap="Pobyt: termín, hosté a účet. Ubytování a poplatek z pobytu se počítají samy po nocích, služby jako snídaně přidáte jedním výběrem."><b>Pobyt</b><span>Hosté, služby a účet</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-shot="ubytko-hoste" data-cap="Kniha hostů (evidenční kniha) se vyplňuje sama ze zapsaných hostů. Hledání podle jména nebo dokladu, tisk a export do CSV."><b>Kniha hostů</b><span>Evidence, tisk, CSV</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-shot="ubytko-ubyport" data-cap="Ubyport: cizinci, které je potřeba nahlásit, i s termínem. Program připraví soubor UNL pro web Ubyportu a po nahrání je označíte jako nahlášené."><b>Ubyport</b><span>Hlášení cizinců policii</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-shot="ubytko-doklad" data-cap="Doklad za pobyt: zjednodušený daňový doklad do 10 000 Kč nebo faktura, rozpis DPH, QR platba. Vytisknete ho, stáhnete jako PDF nebo pošlete e-mailem."><b>Doklad</b><span>Účtenka, faktura, PDF</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-shot="ubytko-trzby" data-cap="Tržby za období podle plateb a sazeb DPH. Odtud vede cesta k exportu pro účetní a přehledu poplatků z pobytu pro obec."><b>Tržby</b><span>Platby a DPH</span></button>
+      </div>
+      <div>
+        <div class="win">
+          <div class="bar"><i></i><i></i><i></i><span id="tour-url">MojeUbytko · Obsazenost</span></div>
+          <img id="tour-img" class="zoom" src="img/ubytko-obsazenost.webp" width="1360" height="850" alt="Obsazenost v MojeUbytku">
+        </div>
+        <p class="cap" id="tour-cap" aria-live="polite">Obsazenost: pokoje a dny v jedné tabulce. Rezervace, ubytovaní a odjetí mají vlastní barvu, klepnutím na volný den založíte pobyt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="co-umi">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Co umí</p>
+      <h2>Všechno, co penzion potřebuje</h2>
+      <p>Od rezervace přes příjezd a hlášení cizinců až po doklad a podklady pro účetní. Faktury, sklad a zakázky pro jiné podnikání má <a href="./">Firmička</a>.</p>
+    </div>
+    <div class="mods">
+      <article class="mod">
+        <span class="tag">Rezervace</span>
+        <h3>Obsazenost a pobyty</h3>
+        <p>Kdo, kdy a ve kterém pokoji.</p>
+        <ul><li>Tabulka pokojů a dnů, nový pobyt klepnutím na volný den</li><li>Stavy rezervace, ubytováno, odjeli, nedorazili, zrušeno</li><li>Hlídá překrývání termínů v pokoji</li><li>Obrazovka Dnes: příjezdy, odjezdy a kdo zůstává</li></ul>
+      </article>
+      <article class="mod">
+        <span class="tag">Booking a Airbnb</span>
+        <h3>Rezervace z kalendářů</h3>
+        <p>Termíny z Bookingu a Airbnb se načtou samy.</p>
+        <ul><li>Odkaz na kalendář (iCal) zadáte jednou u každého pokoje</li><li>Nové rezervace se načítají každých 15 minut</li><li>Jméno, počet osob a cenu doplní recepce</li><li>Jen jedním směrem – obsazenost se zpět neposílá</li></ul>
+      </article>
+      <article class="mod">
+        <span class="tag">Hosté</span>
+        <h3>Kniha hostů a Ubyport</h3>
+        <p>Zákonná evidence bez přepisování.</p>
+        <ul><li>Evidenční kniha ze zapsaných hostů, tisk a CSV</li><li>Soubor UNL pro Ubyport s cizinci k nahlášení</li><li>Upozorní na lhůtu 3 pracovních dnů</li><li>Výmaz údajů hostů po 6 letech</li></ul>
+      </article>
+      <article class="mod">
+        <span class="tag">Poplatky</span>
+        <h3>Poplatek z pobytu</h3>
+        <p>Spočítá se sám podle hostů a nocí.</p>
+        <ul><li>Vlastní sazba za osobu a den</li><li>Hosty do 18 let pozná sám, další osvobození zapíšete</li><li>Přehled poplatků za období pro obec, i v CSV</li><li>Prodloužení pobytu = doplatek, ne nový výpočet</li></ul>
+      </article>
+      <article class="mod">
+        <span class="tag">Doklady</span>
+        <h3>Vyúčtování, zálohy, kauce</h3>
+        <p>Doklad za pobyt na jedno kliknutí.</p>
+        <ul><li>Zjednodušený daňový doklad do 10 000 Kč nebo faktura</li><li>Záloha, vratná kauce, storno a vrácení</li><li>QR platba, PDF a odeslání e-mailem</li><li>Plátce i neplátce DPH, služby a sezónní ceny</li></ul>
+      </article>
+      <article class="mod">
+        <span class="tag">Účetní</span>
+        <h3>Tržby, EET a export</h3>
+        <p>Na konci měsíce jeden soubor pro účetní.</p>
+        <ul><li>EET 2.0 pro platby hotově, kartou, QR i poukazem</li><li>Export do POHODY, Money S3 a ISDOC, k tomu CSV a PDF dokladů</li><li>Obsluha s PINem a oprávněními, záznam činností</li><li>Denní zálohy a obnova, data ve vašem počítači</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec band">
+  <div class="wrap split">
+    <div class="sec-head">
+      <p class="eyebrow">Recepce i tablet</p>
+      <h2>Otevírá se v prohlížeči</h2>
+      <p>Na počítači na recepci se MojeUbytko spustí ve vlastním okně. Tablet nebo telefon ve stejné síti ho otevře v prohlížeči – stačí ve Správě povolit tablety v místní síti. Každý z obsluhy se přihlásí svým PINem.</p>
+      <p>Data hostů zůstávají na jednom počítači v penzionu, nikam do cloudu se neposílají. Program je každý den sám zálohuje a ve Windows se může spouštět po zapnutí počítače.</p>
+    </div>
+    <div class="phones">
+      <div class="phone"><img src="img/mob-ubytko.webp" width="390" height="844" alt="Obrazovka Dnes v MojeUbytku na telefonu: příjezdy, odjezdy a ubytovaní hosté" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dl" id="stahnout">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Testovací verze · 0.7.0 · 9. 12. 2026</p>
+      <h2>Stáhnout MojeUbytko</h2>
+      <p>Po dobu testování je MojeUbytko zdarma a bez omezení – licence není potřeba. Když si nejste jistí, berte instalátor pro Windows.</p>
+    </div>
+    <div class="files">
+      <div class="file main">
+        <span class="rec">Doporučeno</span>
+        <h3>Windows instalátor</h3>
+        <span class="meta">MojeUbytko-Setup-0.7.0.exe · 14,1 MB</span>
+        <p>Windows 10 a 11. Instalace bez práv správce, zástupce na ploše a v nabídce Start.</p>
+        <a class="btn primary" href="soubory/MojeUbytko-Setup-0.7.0.exe" download>Stáhnout .exe</a>
+      </div>
+      <div class="file">
+        <h3>Windows bez instalace</h3>
+        <span class="meta">MojeUbytko-0.7.0-windows-portable.zip · 17,7 MB</span>
+        <p>Rozbalíte a spustíte „Spustit MojeUbytko.bat“. Hodí se tam, kde nechcete nic instalovat.</p>
+        <a class="btn ghost" href="soubory/MojeUbytko-0.7.0-windows-portable.zip" download>Stáhnout .zip</a>
+      </div>
+      <div class="file">
+        <h3>Mac a Linux</h3>
+        <span class="meta">MojeUbytko-0.7.0-linux-mac.zip · 0,9 MB</span>
+        <p>Potřebuje Python 3.8 nebo novější. Rozbalte a v Terminálu spusťte start.sh. Pro EET je potřeba doinstalovat balíček cryptography.</p>
+        <a class="btn ghost" href="soubory/MojeUbytko-0.7.0-linux-mac.zip" download>Stáhnout .zip</a>
+      </div>
+    </div>
+    <p class="note">Program zatím není digitálně podepsaný, proto Windows při prvním spuštění může ukázat modré okno „Systém Windows ochránil počítač“. Klikněte na „Další informace“ a pak na „Přesto spustit“. Kontrolní součty SHA-256 jsou v <a href="soubory/SHA256SUMS.txt" style="color:#fff">SHA256SUMS.txt</a>, licenční podmínky v <a href="soubory/MojeUbytko-LICENCE.txt" style="color:#fff">MojeUbytko-LICENCE.txt</a>.</p>
+  </div>
+</section>
+
+<section class="sec" id="otazky">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Otázky</p>
+      <h2>Na co se lidé ptají</h2>
+    </div>
+    <div class="faq">
+      <div>
+        <details open><summary>Pro koho je MojeUbytko?</summary><p>Pro penziony, apartmány, chaty a menší hotely, kde recepce zvládá rezervace, příjezdy i vyúčtování sama. Pokoje, ceny, služby a sezóny si nastavíte ve Správě.</p></details>
+        <details><summary>Kolik to stojí?</summary><p>Po dobu testování nic – MojeUbytko běží bez licence a bez omezení. Než testování skončí, dáme včas vědět, jak to bude dál. Potom poběží ještě 30 dní naplno a dál bude potřeba licence – napište si o ni na <a href="mailto:mojefirmicka@mojefirmicka.cz?subject=Licence%20MojeUbytko&amp;body=N%C3%A1zev%3A%20%0AI%C4%8CO%3A%20%0A">mojefirmicka@mojefirmicka.cz</a>. Bez licence nepůjde založit nový pobyt ani vystavit doklad, ale hosté, kniha hostů, Ubyport, přehledy a export fungují dál a data se nikdy nezamknou.</p></details>
+        <details><summary>Jak funguje Ubyport?</summary><p>U hostů z ciziny zapíšete údaje z dokladu. MojeUbytko připraví soubor UNL podle vzoru Policie ČR, ten nahrajete na web Ubyportu a po stažení doručenky hosty označíte jako nahlášené. Program upozorní, když se blíží lhůta 3 pracovních dnů.</p></details>
+        <details><summary>Spojí se s Bookingem a Airbnb?</summary><p>Načte z nich rezervace přes odkaz na kalendář (iCal), a to jedním směrem: nové termíny se objeví v obsazenosti, jméno a počet osob doplníte. Obsazenost z MojeUbytka se na Booking ani Airbnb neposílá – tam je potřeba termíny zavřít ručně.</p></details>
+      </div>
+      <div>
+        <details><summary>Potřebuju internet?</summary><p>K práci ne. Internet je potřeba pro EET (bez něj se tržby odešlou později), načítání ARES, odeslání dokladů e-mailem, kalendáře Booking a Airbnb a kontrolu nové verze.</p></details>
+        <details><summary>Kde jsou data hostů?</summary><p>Jen ve vašem počítači, v souboru databáze a v denních zálohách. Nikam se neposílají. Údaje hostů starší 6 let program umí vymazat, jak to vyžaduje zákon.</p></details>
+        <details><summary>Jak se dostanu k nové verzi?</summary><p>MojeUbytko jednou denně zkontroluje tady na webu, jestli není nová verze, a ukáže odkaz ke stažení. Novou instalačku spustíte přes tu starou, data zůstanou. O vás ani o hostech se nic neposílá.</p></details>
+        <details><summary>Našel jsem chybu nebo mám nápad. Kam to poslat?</summary><p>Na <a href="mailto:mojefirmicka@mojefirmicka.cz?subject=MojeUbytko%20%E2%80%93%20chyba%20nebo%20n%C3%A1pad&amp;body=Verze%20programu%3A%20%0A%0ACo%20jsem%20d%C4%9Blal(a)%3A%20%0A%0ACo%20se%20stalo%3A%20%0A">mojefirmicka@mojefirmicka.cz</a>. U chyby pomůže číslo verze (Správa → Licence a verze), co jste dělali a co se stalo. Za každé hlášení budeme rádi.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon.svg" alt="">Firmička</a>
+    <span>Kontakt: <a href="mailto:mojefirmicka@mojefirmicka.cz">mojefirmicka@mojefirmicka.cz</a></span>
+    <a href="soubory/MojeUbytko-LICENCE.txt">Licenční podmínky MojeUbytka</a>
+    <a href="soukromi.html">Ochrana osobních údajů</a>
+    <a href="./">Firmička</a>
+    <a href="kasa.html">Kasa</a>
+    <a href="#stahnout">Stáhnout MojeUbytko</a>
+  </div>
+  <div class="wrap"><nav class="foot-links" aria-label="Témata"><a href="/fakturacni-program/">Fakturační program</a><a href="/pokladni-system/">Pokladní systém</a><a href="/skladovy-program/">Skladový program</a><a href="/evidence-zakazek/">Evidence zakázek</a><a href="/eet-2-0/">EET 2.0</a><a href="/navody/">Návody</a></nav></div>
+
+</footer>
+
+<dialog class="lb" id="lb"><button type="button" autofocus>Zavřít ✕</button><img alt=""><p></p></dialog>
+<script src="web.js?v=20261209a"></script>
+</body>
+</html>

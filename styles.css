@@ -418,3 +418,19 @@ footer .foot-links a { color: var(--muted); }
 .page-head h1 em { font-style: normal; color: var(--blue); }
 /* strojové písmo už jen v návodu (příkazy) – ať se jinde nestahuje */
 .faq summary::after, .toc ol li::marker { font-family: var(--body); }
+/* tři programy v přepínači: na úzkém displeji bez šipek a bez tlačítka v hlavičce (stažení je hned v úvodu stránky) */
+@media (max-width: 600px) {
+  .top nav.apps { flex: 1; min-width: 0; justify-content: space-between; }
+  .top nav.apps .app:not([aria-current]) b::after { content: none; }
+  .top .wrap > .btn.small { display: none; }
+}
+@media (max-width: 400px) {
+  .top nav.apps .app { padding: 5px 7px 5px 5px; column-gap: 5px; }
+  .top nav.apps .app b { font-size: 14px; }
+  .top nav.apps .app img { min-width: 20px; width: 20px; height: 20px; }
+}
+/* tři programy + delší menu na úvodu: podtitulky programů až na širokém displeji, odkazy menu se nezalamují */
+.top nav a { white-space: nowrap; }
+@media (max-width: 1500px) { .top nav.apps .app span { display: none; } .top nav.apps .app { grid-template-rows: auto; padding-right: 12px; } .top nav.apps .app img { grid-row: auto; } }
+@media (max-width: 1100px) { .top nav:not(.apps) { display: none; } .top .wrap > .btn.small { margin-left: auto; } }
+@media (max-width: 1100px) and (min-width: 481px) { .top .theme { margin-left: auto; } .top .wrap > .btn.small { margin-left: 0; } }
