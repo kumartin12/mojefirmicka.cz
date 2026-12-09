@@ -1,0 +1,33 @@
+MojeUbytko – testovací verze
+Podmínky užití (verze 1.1, 9. 12. 2026)
+
+1. Program je chráněn autorským právem. Bez souhlasu autora jej nesmíte
+   prodávat, pronajímat ani šířit dál.
+
+1a. Licence: po dobu testování (do 30. 6. 2027) je program zdarma a bez
+   licence. Potom běží ještě 30 dní naplno a dál je potřeba licenční klíč,
+   vázaný na IČO provozovatele (o licenci napište na
+   mojefirmicka@mojefirmicka.cz). Bez platné licence nejde založit nový
+   pobyt ani vystavit nový doklad; hosté, kniha hostů, Ubyport, přehledy,
+   export pro účetní a zálohy fungují dál a data se nikdy nezamykají.
+
+2. Program se poskytuje „TAK, JAK JE“. Autor neodpovídá za škodu vzniklou
+   jeho používáním, za ztrátu dat ani za správnost daňových výstupů, pokud
+   mu tuto odpovědnost neukládá zákon.
+
+3. Za správnost dokladů, sazeb DPH, evidence tržeb, evidence hostů
+   a hlášení cizinců odpovídá vždy uživatel.
+
+4. Data se ukládají na tomto počítači (složka %APPDATA%\MojeUbytko). Obsahují
+   osobní údaje hostů – chraňte je heslem k počítači a zálohy ukládejte
+   bezpečně. Program se připojuje k internetu jen kvůli EET (tržby finanční
+   správě), ARES (vyhledání firmy podle IČO), odeslání dokladů e-mailem,
+   načítání kalendářů Booking/Airbnb (jen když je nastavíte) a jednou denně
+   kvůli kontrole nové verze (stáhne z mojefirmicka.cz jen číslo verze, nic
+   o vás ani o hostech neposílá; jde vypnout ve Správa → Licence a verze).
+
+5. Součástí instalace jsou programy třetích stran pod vlastními licencemi:
+   Python (python\LICENSE.txt), knihovny ve složce licence a postup
+   generátoru QR kódu podle Project Nayuki (MIT).
+
+Pokračováním v instalaci s těmito podmínkami souhlasíte.
