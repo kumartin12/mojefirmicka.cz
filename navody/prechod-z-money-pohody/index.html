@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://mojefirmicka.cz/navody/prechod-z-money-pohody/">
+<title>Přechod z Money, Pohody nebo iDokladu na Firmičku – převod dat | Firmička</title>
+<meta name="description" content="Jak přejít na Firmičku z Money, POHODY, iDokladu nebo Fakturoidu: převod adresáře, zboží se stavem skladu a faktur z ISDOC se zachovanými čísly. Postup krok za krokem.">
+<meta property="og:title" content="Přechod z Money, Pohody nebo iDokladu na Firmičku – převod dat | Firmička">
+<meta property="og:description" content="Jak přejít na Firmičku z Money, POHODY, iDokladu nebo Fakturoidu: převod adresáře, zboží se stavem skladu a faktur z ISDOC se zachovanými čísly. Postup krok za krokem.">
+<meta property="og:image" content="https://mojefirmicka.cz/img/prehled.webp">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/styles.css?v=20261211a">
+<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Firmička", "item": "https://mojefirmicka.cz/"}, {"@type": "ListItem", "position": 2, "name": "Návody", "item": "https://mojefirmicka.cz/navody/"}, {"@type": "ListItem", "position": 3, "name": "Přechod z Money nebo Pohody na Firmičku", "item": "https://mojefirmicka.cz/navody/prechod-z-money-pohody/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Přechod z Money nebo Pohody na Firmičku", "description": "Jak přejít na Firmičku z Money, POHODY, iDokladu nebo Fakturoidu: převod adresáře, zboží se stavem skladu a faktur z ISDOC se zachovanými čísly. Postup krok za krokem.", "inLanguage": "cs", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "image": "https://mojefirmicka.cz/img/prehled.webp", "author": {"@type": "Organization", "name": "Firmička", "url": "https://mojefirmicka.cz/"}, "publisher": {"@type": "Organization", "name": "Firmička", "url": "https://mojefirmicka.cz/", "logo": {"@type": "ImageObject", "url": "https://mojefirmicka.cz/icon.svg"}}, "mainEntityOfPage": "https://mojefirmicka.cz/navody/prechod-z-money-pohody/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Přijdu o data ve starém programu?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Firmička jen načte soubory, které ze starého programu vyexportujete. Starý program i jeho data zůstanou beze změny."}}, {"@type": "Question", "name": "Zůstanou čísla faktur?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Převedené faktury mají stejná čísla jako v původním programu a Firmička nabídne pokračovat ve stejné číselné řadě."}}, {"@type": "Question", "name": "Převede se stav skladu?", "acceptedAnswer": {"@type": "Answer", "text": "Ano, jako počáteční stav u nově importovaného zboží. Historie skladových pohybů se nepřevádí."}}, {"@type": "Question", "name": "Může účetní dál používat Money nebo Pohodu?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Firmička exportuje doklady ve formátech POHODA XML, Money S3 XML a ISDOC."}}, {"@type": "Question", "name": "Kolik to stojí?", "acceptedAnswer": {"@type": "Answer", "text": "Firmička je ve vývoji a k testování zdarma. Firmička po 30 dnech potřebuje bezplatnou testovací licenci na 6 měsíců – napište si o ni na mojefirmicka@mojefirmicka.cz (název firmy, IČO a počet uživatelů)."}}]}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <nav class="apps" aria-label="Naše programy"><a class="app" href="/" aria-current="true"><img src="/icon.svg" alt=""><b>Firmička</b><span>faktury, sklad, zakázky</span></a><a class="app" href="/kasa.html"><img src="/img/kasa-icon.svg" alt=""><b>Kasa</b><span>jednoduchá pokladna</span></a><a class="app" href="/ubytko.html"><img src="/img/ubytko-icon.svg" alt=""><b>MojeUbytko</b><span>penziony a ubytování</span></a><a class="app" href="https://cisnik-pos.cz/"><img src="/img/cisnik-icon.svg" alt=""><b>Číšník POS</b><span>hospody a restaurace</span></a></nav>
+    <nav>
+      <a href="/fakturacni-program/">Faktury</a>
+      <a href="/pokladni-system/">Pokladna</a>
+      <a href="/skladovy-program/">Sklad</a>
+      <a href="/evidence-zakazek/">Zakázky</a>
+      <a href="/navody/">Návody</a>
+    </nav>
+    <button class="theme" type="button" aria-label="Přepnout světlý / tmavý vzhled" title="Světlý / tmavý vzhled">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <a class="btn primary small" href="/stahnout.html">Stáhnout</a>
+  </div>
+</header>
+
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Drobečková navigace"><a href="/">Firmička</a> <span aria-hidden="true">›</span> <a href="/navody/">Návody</a> <span aria-hidden="true">›</span> <span>Přechod z Money nebo Pohody na Firmičku</span></nav>
+    <p class="eyebrow">Návod · aktualizováno 11. 12. 2026</p>
+    <h1>Přechod z Money nebo Pohody na Firmičku</h1>
+    <p class="lead">Adresář, zboží se stavem skladu i vydané a přijaté faktury převedete bez přepisování. Co jde převést, jak na to a na co si dát pozor.</p>
+  </div>
+</section>
+<section class="sec art">
+  <div class="wrap art-grid">
+    <nav class="toc" aria-label="Obsah článku"><p class="eyebrow">Obsah</p><ol><li><a href="#co-prevedete">Co se dá převést</a></li><li><a href="#kdy">Kdy přejít</a></li><li><a href="#postup">Postup krok za krokem</a></li><li><a href="#pozor">Na co si dát pozor</a></li><li><a href="#co-ne">Co se nepřevádí</a></li><li><a href="#ucetni">A co účetní?</a></li><li><a href="#pomoc">Když něco nepůjde</a></li></ol></nav>
+    <article class="prose"><section id="co-prevedete"><h2>Co se dá převést</h2><p>Celý převod jedním tlačítkem Firmička nemá – a většinou není potřeba. Převádí se po částech to, s čím budete dál pracovat:</p><ul><li><b>Adresář</b> (odběratelé a dodavatelé) – z tabulky CSV nebo Excelu (.xlsx).</li><li><b>Zboží a služby</b> – z tabulky, i s počátečním stavem skladu, nákupní cenou, EAN, sazbou DPH a minimálním stavem.</li><li><b>Vydané faktury</b> – ze souborů ISDOC, se zachovanými čísly. Uhrazené, nebo jako pohledávky.</li><li><b>Přijaté faktury</b> – ze souborů ISDOC (i hromadně v ZIP). PDF s vloženým ISDOC načte hlídaná složka.</li><li><b>Platby</b> – výpis z banky (GPC, camt.053 nebo CSV) se načte a spáruje s fakturami podle variabilního symbolu a částky.</li></ul><p><b>ISDOC</b> je český standard elektronické faktury. Exportovat ho umí většina fakturačních a účetních programů – POHODA, Money, iDoklad, Fakturoid a další. Tabulku do Excelu nebo CSV uloží prakticky každý program.</p></section><section id="kdy"><h2>Kdy přejít</h2><p>Nejjednodušší je začít k <b>1. lednu</b> nebo k začátku čtvrtletí či měsíce – podle toho, jak podáváte DPH. Starý rok (období) dokončíte ve starém programu a ve Firmičce začnete načisto.</p><p>Přecházíte během roku? Převeďte i vydané faktury od začátku roku. Pak vám ve Firmičce sedí přehledy, dlužníci i číselná řada.</p></section><section id="postup"><h2>Postup krok za krokem</h2><ol><li><b>Nainstalujte Firmičku</b> a vyplňte údaje o firmě. Podle IČO je doplní z ARES.</li><li><b>Adresář:</b> ve starém programu uložte seznam firem do Excelu nebo CSV. Ve Firmičce otevřete <i>Adresář → Import CSV / Excel</i> a nahrajte soubor. Firmička sama pozná sloupce (název, IČO, DIČ, adresa, e-mail, telefon…) a ukáže náhled. Když něco nesedí, sloupec změníte. Firmy, které už v adresáři máte, se přeskočí nebo doplní – prázdná buňka v souboru nikdy nic nesmaže.</li><li><b>Zboží:</b> stejně v <i>Sklad → Import CSV / Excel</i>. Počáteční stav se nastaví jen u nového zboží. Hodí se tedy importovat k datu, ke kterému máte stav skladu spočítaný (třeba po inventuře).</li><li><b>Vydané faktury:</b> ve starém programu je vyexportujte jako ISDOC (víc souborů nebo jeden ZIP). Ve Firmičce otevřete <i>Vydané faktury → Převod z jiného programu</i>. Nejdřív uvidíte přehled, nic se hned neuloží. Vyberete, jestli jsou faktury uhrazené, nebo je převést jako neuhrazené. Faktury si nechají svá čísla a Firmička nabídne pokračovat ve stejné číselné řadě.</li><li><b>Přijaté faktury:</b> <i>Přijaté faktury → Import ISDOC hromadně</i>. Před uložením je zkontrolujete.</li><li><b>Banka:</b> načtěte výpis od začátku období a platby se spárují s fakturami.</li></ol></section><section id="pozor"><h2>Na co si dát pozor</h2><ul><li>Faktury se převádějí tak, jak byly vystavené: <b>nemění sklad</b> a <b>nic se neposílá do EET</b>.</li><li>Převádějí se faktury, dobropisy a daňové doklady k přijatým zálohám v korunách. Zálohové faktury (výzvy k platbě) ne – nejsou to daňové doklady.</li><li>Najednou jde načíst až 300 faktur. Víc rozdělte do několika dávek, faktura se stejným číslem se podruhé přeskočí.</li><li>Máte zapnuté automatické upomínky? Neuhrazené faktury po splatnosti by jim hned odešly – jako neuhrazené převádějte jen ty, které opravdu zaplacené nejsou.</li><li>Tabulka pro import může mít nejvýš 5 MB a 20 000 řádků.</li></ul></section><section id="co-ne"><h2>Co se nepřevádí</h2><ul><li>historie pohybů skladu – převede se jen současný stav jako počáteční,</li><li>zakázky, nabídky a objednávky,</li><li>pokladní doklady a historie EET,</li><li>účetnictví – Firmička je pro daňovou evidenci, podvojné účetnictví nevede.</li></ul><p>Starý program si proto nechte. Doklady musíte archivovat po dobu, kterou stanoví zákon, a ve starém programu je kdykoli dohledáte.</p></section><section id="ucetni"><h2>A co účetní?</h2><p>Vaše účetní může dál pracovat ve svém programu. Firmička pro ni připraví export za měsíc nebo čtvrtletí: <b>POHODA XML</b>, <b>Money S3 XML</b>, <b>ISDOC</b> nebo CSV – vydané i přijaté faktury, tržby z pokladny a peněžní deník.</p></section><section id="pomoc"><h2>Když něco nepůjde</h2><p>Exporty se program od programu liší. Když import nezvládne váš soubor, pošlete nám ho (klidně s vymyšlenými údaji) na <a href="mailto:mojefirmicka@mojefirmicka.cz?subject=P%C5%99evod%20z%20jin%C3%A9ho%20programu">mojefirmicka@mojefirmicka.cz</a> a napište, z jakého programu je. Import upravíme.</p></section><section id='otazky'><h2>Časté otázky</h2><details><summary>Přijdu o data ve starém programu?</summary><p>Ne. Firmička jen načte soubory, které ze starého programu vyexportujete. Starý program i jeho data zůstanou beze změny.</p></details><details><summary>Zůstanou čísla faktur?</summary><p>Ano. Převedené faktury mají stejná čísla jako v původním programu a Firmička nabídne pokračovat ve stejné číselné řadě.</p></details><details><summary>Převede se stav skladu?</summary><p>Ano, jako počáteční stav u nově importovaného zboží. Historie skladových pohybů se nepřevádí.</p></details><details><summary>Může účetní dál používat Money nebo Pohodu?</summary><p>Ano. Firmička exportuje doklady ve formátech POHODA XML, Money S3 XML a ISDOC.</p></details><details><summary>Kolik to stojí?</summary><p>Firmička je ve vývoji a k testování zdarma. Firmička po 30 dnech potřebuje bezplatnou testovací licenci na 6 měsíců – napište si o ni na <a href="mailto:mojefirmicka@mojefirmicka.cz?subject=Testovac%C3%AD%20licence%20Firmi%C4%8Dka&amp;body=N%C3%A1zev%20firmy%3A%20%0AI%C4%8CO%3A%20%0APo%C4%8Det%20u%C5%BEivatel%C5%AF%3A%20%0A">mojefirmicka@mojefirmicka.cz</a> (název firmy, IČO a počet uživatelů).</p></details></section></article>
+  </div>
+</section>
+<section class="sec band">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Další části Firmičky</p><h2>Všechno v jednom programu</h2>
+    <p>Firmička spojuje faktury, pokladnu, sklad a zakázky. Data jsou na jednom místě a nic se nepřepisuje dvakrát.</p></div>
+    <div class="rel"><a class="rel-i" href="/fakturacni-program/"><b>Fakturační program</b><span>→</span></a><a class="rel-i" href="/pokladni-system/"><b>Pokladní systém</b><span>→</span></a><a class="rel-i" href="/skladovy-program/"><b>Skladový program</b><span>→</span></a><a class="rel-i" href="/evidence-zakazek/"><b>Evidence zakázek</b><span>→</span></a><a class="rel-i" href="/eet-2-0/"><b>EET 2.0</b><span>→</span></a></div>
+  </div>
+</section>
+<section class="sec dl">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Ve vývoji – zdarma k testování</p><h2>Vyzkoušejte Firmičku</h2>
+    <p>Bez registrace a bez zadávání karty. Pro Windows, Mac i Linux. Data zůstávají ve vašem počítači.</p></div>
+    <div class="cta"><a class="btn primary" href="/stahnout.html">Stáhnout Firmičku</a><a class="btn ghost light" href="/#prohlidka">Prohlédnout program</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/icon.svg" alt="">Firmička</a>
+    <span>Kontakt: <a href="mailto:mojefirmicka@mojefirmicka.cz">mojefirmicka@mojefirmicka.cz</a></span>
+    <a href="/podminky.html">Licenční podmínky</a>
+    <a href="/soukromi.html">Ochrana osobních údajů</a>
+    <a href="/stahnout.html">Ke stažení</a>
+    <a href="/kasa.html">Firmička Kasa</a>
+  </div>
+  <div class="wrap"><nav class="foot-links" aria-label="Témata"><a href="/fakturacni-program/">Fakturační program</a><a href="/pokladni-system/">Pokladní systém</a><a href="/skladovy-program/">Skladový program</a><a href="/evidence-zakazek/">Evidence zakázek</a><a href="/eet-2-0/">EET 2.0</a><a href="/program-pro-penzion/">Program pro penzion</a><a href="/navody/">Návody</a><a href="https://cisnik-pos.cz/">Číšník POS – pokladna pro hospody</a></nav></div>
+</footer>
+
+<dialog class="lb" id="lb"><button type="button" autofocus>Zavřít ✕</button><img alt=""><p></p></dialog>
+<script src="/web.js?v=20261209a"></script>
+</body>
+</html>
