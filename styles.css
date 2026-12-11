@@ -432,5 +432,10 @@ footer .foot-links a { color: var(--muted); }
 /* tři programy + delší menu na úvodu: podtitulky programů až na širokém displeji, odkazy menu se nezalamují */
 .top nav a { white-space: nowrap; }
 @media (max-width: 1500px) { .top nav.apps .app span { display: none; } .top nav.apps .app { grid-template-rows: auto; padding-right: 12px; } .top nav.apps .app img { grid-row: auto; } }
-@media (max-width: 1100px) { .top nav:not(.apps) { display: none; } .top .wrap > .btn.small { margin-left: auto; } }
-@media (max-width: 1100px) and (min-width: 481px) { .top .theme { margin-left: auto; } .top .wrap > .btn.small { margin-left: 0; } }
+@media (max-width: 1360px) { .top nav:not(.apps) { display: none; } .top .wrap > .btn.small { margin-left: auto; } }
+@media (max-width: 1360px) and (min-width: 481px) { .top .theme { margin-left: auto; } .top .wrap > .btn.small { margin-left: 0; } }
+/* čtyři programy (+ Číšník POS): na mobilu mřížka 2×2, ať se vejdou všechny */
+@media (max-width: 600px) {
+  .top nav.apps { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+  .top nav.apps .app { justify-content: start; }
+}
