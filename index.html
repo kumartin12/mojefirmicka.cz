@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css?v=20261209a">
 <script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Firmička", "description": "Program pro živnostníky a malé firmy: faktury s QR platbou, sklad, pokladna s EET 2.0, zakázky, docházka a podklady pro účetní. Běží ve vašem počítači.", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11, macOS, Linux", "url": "https://mojefirmicka.cz/", "image": "https://mojefirmicka.cz/img/prehled.webp", "inLanguage": "cs", "downloadUrl": "https://mojefirmicka.cz/stahnout.html", "softwareVersion": "1.14.13"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Firmička", "description": "Program pro živnostníky a malé firmy: faktury s QR platbou, sklad, pokladna s EET 2.0, zakázky, docházka a podklady pro účetní. Běží ve vašem počítači.", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11, macOS, Linux", "url": "https://mojefirmicka.cz/", "image": "https://mojefirmicka.cz/img/prehled.webp", "inLanguage": "cs", "downloadUrl": "https://mojefirmicka.cz/stahnout.html", "softwareVersion": "1.15.0"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Firmička", "url": "https://mojefirmicka.cz/", "inLanguage": "cs"}</script>
 </head>
 <body>
@@ -103,6 +103,7 @@
         <button class="tab" role="tab" aria-selected="false" data-shot="zakazka" data-cap="Detail zakázky: změna stavu, záznam o kontaktu se zákazníkem, materiál a práce. Zakázkový list A5 vytisknete i s podpisem."><b>Detail zakázky</b><span>Historie a zakázkový list</span></button>
         <button class="tab" role="tab" aria-selected="false" data-shot="sklad" data-cap="Sklad se stavem, minimem, nákupní cenou a hodnotou zásob. Co dochází, je zvýrazněné."><b>Sklad</b><span>Zásoby, minima, inventura</span></button>
         <button class="tab" role="tab" aria-selected="false" data-shot="majetek" data-cap="Evidence majetku: inventární čísla, kde co je a kdo to má, pořizovací cena a záruka. Štítky s QR kódem vytisknete na arch A4 i na tiskárnu štítků."><b>Majetek</b><span>Evidence a štítky s QR</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-shot="jizdy" data-cap="Kniha jízd: jízdy služební i soukromé s navazujícím stavem tachometru, tankování a jízdy k zakázkám. U soukromého auta spočítá náhrady podle sazeb, které zadáte, a porovná je s paušálem na dopravu. Vytisknete ji jako PDF pro účetní."><b>Kniha jízd</b><span>Tachometr, tankování, náhrady</span></button>
         <button class="tab" role="tab" aria-selected="false" data-shot="kalendar" data-cap="Společný kalendář s dovolenými, schůzkami a termíny. Státní svátky se doplní samy."><b>Kalendář</b><span>Dovolené, termíny, svátky</span></button>
         <button class="tab" role="tab" aria-selected="false" data-shot="dochazka" data-cap="Docházka: kdo je v práci, odpracováno proti fondu, dovolená a nemoc z kalendáře. Zapomenuté odpípnutí nebo opravu času schvaluje vedoucí a původní čas zůstane ve výkazu."><b>Docházka</b><span>Příchody, výkaz, schvalování</span></button>
         <button class="tab" role="tab" aria-selected="false" data-shot="pichacka" data-cap="Píchačka na tabletu u vchodu: klepnete na své jméno, naťukáte PIN na číselníku a dáte Příchod nebo Odchod. Na dlaždicích je vidět, kdo je v práci. Uživatel s oprávněním jen pro píchačku nic jiného neuvidí, po 5 špatných PINech se osoba na 5 minut zablokuje."><b>Píchačka</b><span>Tablet u vchodu s PINem</span></button>
@@ -149,13 +150,13 @@
         <span class="tag">Servis</span>
         <h3>Zakázky</h3>
         <p>Od přijetí opravy po vyzvednutí.</p>
-        <ul><li>Zakázkový list A5 s podpisem zákazníka</li><li>Stavy a historie: čeká na díl, hotová…</li><li>E-mail zákazníkovi, že je hotovo</li><li>Odpracované hodiny z docházky rovnou do zakázky</li><li>Nabídka se jedním klikem stane zakázkou nebo fakturou</li></ul>
+        <ul><li>Zakázkový list A5 s podpisem zákazníka</li><li>Stavy a historie: čeká na díl, hotová…</li><li>E-mail zákazníkovi, že je hotovo</li><li>Odpracované hodiny z docházky rovnou do zakázky</li><li>Jízdy k zakázce – ujeté km rovnou do materiálu a práce</li><li>Nabídka se jedním klikem stane zakázkou nebo fakturou</li></ul>
       <a class="more" href="/evidence-zakazek/">Víc o evidenci zakázek →</a></article>
       <article class="mod">
         <span class="tag">Peníze</span>
-        <h3>Banka a deník</h3>
+        <h3>Banka, deník a kniha jízd</h3>
         <p>Platby se spárují samy podle variabilního symbolu.</p>
-        <ul><li>Import výpisu (GPC, camt.053, CSV) a hromadné párování plateb</li><li>Peněžní deník příjmů a výdajů</li><li>Přiznání k DPH odeslané datovou schránkou</li></ul>
+        <ul><li>Import výpisu (GPC, camt.053, CSV) a hromadné párování plateb</li><li>Peněžní deník příjmů a výdajů</li><li>Přiznání k DPH odeslané datovou schránkou</li><li>Kniha jízd: tachometr, tankování, náhrady za soukromé auto a porovnání s paušálem</li></ul>
       </article>
       <article class="mod">
         <span class="tag">Tým</span>
@@ -271,7 +272,7 @@
 <section class="sec dl" id="stahnout">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Ve vývoji · verze 1.14.13 · 9. 12. 2026</p>
+      <p class="eyebrow">Ve vývoji · verze 1.15.0 · 11. 12. 2026</p>
       <h2>Stáhnout Firmičku</h2>
       <p>Když si nejste jistí, berte instalátor pro Windows. Návod k instalaci a přehled novinek najdete na <a href="stahnout.html" style="color:#fff">stránce ke stažení</a>.</p>
     </div>
@@ -279,21 +280,21 @@
       <div class="file main">
         <span class="rec">Doporučeno</span>
         <h3>Windows instalátor</h3>
-        <span class="meta">Firmicka-Setup-1.14.13.exe · 17,1 MB</span>
+        <span class="meta">Firmicka-Setup-1.15.0.exe · 17,3 MB</span>
         <p>Windows 10 a 11. Vytvoří zástupce na ploše a v nabídce Start a sám dělá denní zálohy.</p>
-        <a class="btn primary" href="soubory/Firmicka-Setup-1.14.13.exe" download>Stáhnout .exe</a>
+        <a class="btn primary" href="soubory/Firmicka-Setup-1.15.0.exe" download>Stáhnout .exe</a>
       </div>
       <div class="file">
         <h3>Windows bez instalace</h3>
-        <span class="meta">Firmicka-1.14.13-windows-portable.zip · 22,4 MB</span>
+        <span class="meta">Firmicka-1.15.0-windows-portable.zip · 22,7 MB</span>
         <p>Rozbalíte třeba na flashku a spustíte. Hodí se na počítače, kam nejde nic instalovat.</p>
-        <a class="btn ghost" href="soubory/Firmicka-1.14.13-windows-portable.zip" download>Stáhnout .zip</a>
+        <a class="btn ghost" href="soubory/Firmicka-1.15.0-windows-portable.zip" download>Stáhnout .zip</a>
       </div>
       <div class="file">
         <h3>Mac a Linux</h3>
-        <span class="meta">Firmicka-1.14.13-linux-mac.zip · 1,1 MB</span>
+        <span class="meta">Firmicka-1.15.0-linux-mac.zip · 1,2 MB</span>
         <p>Potřebuje Python 3.8 nebo novější. Postup najdete v návodu na stránce ke stažení.</p>
-        <a class="btn ghost" href="soubory/Firmicka-1.14.13-linux-mac.zip" download>Stáhnout .zip</a>
+        <a class="btn ghost" href="soubory/Firmicka-1.15.0-linux-mac.zip" download>Stáhnout .zip</a>
       </div>
     </div>
     <p class="note">Program zatím není digitálně podepsaný, proto Windows při prvním spuštění může ukázat modré okno „Systém Windows ochránil počítač“. Klikněte na „Další informace“ a pak na „Přesto spustit“.</p>
@@ -341,7 +342,7 @@
     <a href="stahnout.html#novinky">Co je nového</a>
     <a href="kasa.html">Firmička Kasa</a>
   </div>
-  <div class="wrap"><nav class="foot-links" aria-label="Témata"><a href="/fakturacni-program/">Fakturační program</a><a href="/pokladni-system/">Pokladní systém</a><a href="/skladovy-program/">Skladový program</a><a href="/evidence-zakazek/">Evidence zakázek</a><a href="/eet-2-0/">EET 2.0</a><a href="/program-pro-penzion/">Program pro penzion</a><a href="/navody/">Návody</a></nav></div>
+  <div class="wrap"><nav class="foot-links" aria-label="Témata"><a href="/fakturacni-program/">Fakturační program</a><a href="/pokladni-system/">Pokladní systém</a><a href="/skladovy-program/">Skladový program</a><a href="/evidence-zakazek/">Evidence zakázek</a><a href="/eet-2-0/">EET 2.0</a><a href="/program-pro-penzion/">Program pro penzion</a><a href="/navody/">Návody</a><a href="https://cisnik-pos.cz/">Číšník POS – pokladna pro hospody</a></nav></div>
 
 </footer>
 
