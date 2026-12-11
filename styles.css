@@ -439,3 +439,5 @@ footer .foot-links a { color: var(--muted); }
   .top nav.apps { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
   .top nav.apps .app { justify-content: start; }
 }
+/* tlačítko v hlavičce („Stáhnout Kasu“) se nezalamuje ani se 4 programy v přepínači */
+.top .btn { white-space: nowrap; }
