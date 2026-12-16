@@ -1,6 +1,6 @@
 {
- "verze": "1.15.0",
- "datum": "2026-12-11",
- "novinky": "Nová Kniha jízd: tachometr, tankování, náhrady za soukromé auto, porovnání s paušálem a jízdy k zakázkám (km do materiálu a práce).",
+ "verze": "1.15.1",
+ "datum": "2026-12-16",
+ "novinky": "Hledání po slovech v libovolném pořadí a bez háčků a čárek – „axagon cerveny“ najde „Kabel AXAGON 0,15 m červený“ (sklad, adresář, zakázky, majetek, poznámky). Tisk seznamů se vejde celý na A4.",
  "odkaz": "https://mojefirmicka.cz/stahnout.html"
 }
