@@ -1,6 +1,6 @@
 {
- "verze": "0.4.3",
- "datum": "2026-12-08",
- "novinky": "Rychlejší a bezpečnější verze pro Windows (zkompilovaná). Po dobu testování zdarma a bez licence.",
+ "verze": "0.4.4",
+ "datum": "2026-12-17",
+ "novinky": "Účtenku pošlete zákazníkovi e-mailem – jako PDF, které vypadá stejně jako vytištěná účtenka (i s kódem EET a QR platbou). Odchozí e-mail nastavíte v Nastavení → E-mail.",
  "odkaz": "https://mojefirmicka.cz/kasa.html"
 }
