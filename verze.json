@@ -1,6 +1,6 @@
 {
- "verze": "1.15.1",
- "datum": "2026-12-16",
- "novinky": "Hledání po slovech v libovolném pořadí a bez háčků a čárek – „axagon cerveny“ najde „Kabel AXAGON 0,15 m červený“ (sklad, adresář, zakázky, majetek, poznámky). Tisk seznamů se vejde celý na A4.",
+ "verze": "1.15.2",
+ "datum": "2026-12-17",
+ "novinky": "Pokladna: účtenku pošlete zákazníkovi e-mailem – jako PDF, které vypadá stejně jako vytištěná účtenka (i s kódem EET). U každé účtenky je i tlačítko PDF.",
  "odkaz": "https://mojefirmicka.cz/stahnout.html"
 }
