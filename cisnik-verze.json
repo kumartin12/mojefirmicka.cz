@@ -1,10 +1,10 @@
 {
- "verze": "0.5.3",
+ "verze": "0.5.4",
  "datum": "2026-12-19",
- "novinky": "Po aktualizaci tlačítkem se už neotevírá druhé okno pokladny – stávající okno se samo znovu připojí.",
+ "novinky": "Údaje podniku z ARES: napíšete IČO, klepnete na Načíst údaje z ARES a název, DIČ a adresa se doplní samy – při prvním spuštění i ve Správě → Nastavení.",
  "odkaz": "https://cisnik-pos.cz/windows.html",
- "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.3.exe",
- "sha256": "9fea81805094af076df8a3752e895a9ba26d4737c80f1acaff54d2c86552f837",
- "velikost": 12121841,
- "podpis": "e29e071b4a9c84dc2958af7f1b774a4e1a95c30c5e2176c960e75cd2822b328aa12c63006cf7467b7d2a3f8fbf250caff6388cc1d9b870c6fed265aa8989380d"
+ "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.4.exe",
+ "sha256": "2c07bb85713636729637b74b0534dc44f3eeaac45d259d40f9c960a41979289e",
+ "velikost": 12121669,
+ "podpis": "e1140e4076a4f330041e2643f577a01c4155f30bf3901ee72aca2f9f6b64c14a8339c9f84ca532cc7d1be5385909df433b3a03e6555664f1190d8d80089cbd0e"
 }
