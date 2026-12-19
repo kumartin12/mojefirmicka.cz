@@ -1,6 +1,10 @@
 {
- "verze": "0.4.4",
- "datum": "2026-12-17",
- "novinky": "Účtenku pošlete zákazníkovi e-mailem – jako PDF, které vypadá stejně jako vytištěná účtenka (i s kódem EET a QR platbou). Odchozí e-mail nastavíte v Nastavení → E-mail.",
- "odkaz": "https://mojefirmicka.cz/kasa.html"
+ "verze": "0.4.5",
+ "datum": "2026-12-19",
+ "novinky": "Aktualizace jedním tlačítkem: Kasa si příště novou verzi sama stáhne, ověří, zazálohuje data a nainstaluje. Tuto verzi ještě nainstalujte ručně.",
+ "odkaz": "https://mojefirmicka.cz/kasa.html",
+ "instalacka": "https://mojefirmicka.cz/soubory/FirmickaKasa-Setup-0.4.5.exe",
+ "sha256": "53433e5681be12fc2a306a757514015f90089a0ccfa079536254dd07da7fef17",
+ "velikost": 14127721,
+ "podpis": "2ed3d2968ff7c2b179fc3123aeda1b497256b72ea2c1a45d7c8859f3f4a414736e4691345f96ed547b10801c9d6127d425c26482be1c1d954415902fce834501"
 }
