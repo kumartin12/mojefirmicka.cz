@@ -1,10 +1,10 @@
 {
- "verze": "0.5.0",
+ "verze": "0.5.1",
  "datum": "2026-12-19",
- "novinky": "Aktualizace jedním tlačítkem, QR objednávky ze stolu, export pro účetní (POHODA, Money S3), hlídání storen, záchranný kód pro zapomenutý PIN vedoucího, dotaz na odeslání do kuchyně.",
+ "novinky": "Když host přes QR kód zavolá obsluhu, chce platit nebo pošle objednávku, ukáže se to výrazně nahoře na každé obrazovce a pípne. Obsahuje vše z 0.5.0: aktualizace tlačítkem, QR objednávky, export pro účetní, hlídání storen, záchranný kód PINu.",
  "odkaz": "https://cisnik-pos.cz/windows.html",
- "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.0.exe",
- "sha256": "3fc09ed8b0c3da4a45d7a716d868f83fa69e59c1ed547f86de0aaca311171a76",
- "velikost": 12119010,
- "podpis": "c02c9382d8cffe927ac1593a58a3325029708e660ef5399f40c4ed139d449b84d36fa6dda293d49c34cd401874f4f26c57ea237851ed00b88fc06333fffd930f"
+ "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.1.exe",
+ "sha256": "a43bc18b5347aa4a09a293c5c0982e3998981f772705216968ad25119bb04888",
+ "velikost": 12123887,
+ "podpis": "df5add78c469ee3210d48dc05b349a6d46af812f6695e5fba0bdb2c924864715692b56318c2a9256e0efa0b5ba1ce698c88efd6d00ee00da3cdb0e4a7be76b04"
 }
