@@ -1,9 +1,9 @@
 443821ded46913597725f4fef45aa5e99deff7de2f63313cc8719a23f80a43f2  Firmicka-Setup-1.15.3.exe
 3a876ab5439a0d30336aad8708a6e31b617e39e3504742294bb0e07bf33bce9b  Firmicka-1.15.3-windows-portable.zip
 8df4f2fa9ffb4fd60783aff88e6e2e59cb19886535a7221dc9cb6f53f7d19960  Firmicka-1.15.3-linux-mac.zip
-53433e5681be12fc2a306a757514015f90089a0ccfa079536254dd07da7fef17  FirmickaKasa-Setup-0.4.5.exe
-e8e0dae2dc2a6d638d40b7e73a730c02b3b0161066d84c8c6fafcb30bdb49d03  FirmickaKasa-0.4.5-windows-portable.zip
-b1823853fadc3c479170119e0b0f4726563624e0deee9a83dc2b3298e5bf8520  FirmickaKasa-0.4.5-linux-mac.zip
+3764c6d816f473c86835100cf9a7869e73a7184152622f2c89ef4d0d6a6b1efd  FirmickaKasa-Setup-0.4.6.exe
+4a851658594b71de22f7edd302e0b852a742fbb98791c5d44de6fe4bc2c023d1  FirmickaKasa-0.4.6-windows-portable.zip
+b4538b89c263eec50c84edbf8bf6553c73fb16810add1dea76fc82aa3b3bf447  FirmickaKasa-0.4.6-linux-mac.zip
 a2432aaafc0953aff8061ce323ffc95777ac08a48062eed676510c5891c9585d  MojeUbytko-Setup-0.7.0.exe
 6a8be1e1f370dce364fc3da59c2a56722713f58954835155b8a482fa7f4ff20a  MojeUbytko-0.7.0-windows-portable.zip
 64e331f165ab6233e09bf0435ce51e52d582f3ba3b0ab7ddfe8942abef60def0  MojeUbytko-0.7.0-linux-mac.zip
