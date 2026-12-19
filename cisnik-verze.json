@@ -1,10 +1,10 @@
 {
- "verze": "0.5.4",
+ "verze": "0.5.5",
  "datum": "2026-12-19",
- "novinky": "Údaje podniku z ARES: napíšete IČO, klepnete na Načíst údaje z ARES a název, DIČ a adresa se doplní samy – při prvním spuštění i ve Správě → Nastavení.",
+ "novinky": "Potvrzení při ubrání položky: když obsluha ťukne na mínus, Číšník se zeptá „Ubrat 1× …?“ – omylem se už nic z účtu neubere.",
  "odkaz": "https://cisnik-pos.cz/windows.html",
- "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.4.exe",
- "sha256": "2c07bb85713636729637b74b0534dc44f3eeaac45d259d40f9c960a41979289e",
- "velikost": 12121669,
- "podpis": "e1140e4076a4f330041e2643f577a01c4155f30bf3901ee72aca2f9f6b64c14a8339c9f84ca532cc7d1be5385909df433b3a03e6555664f1190d8d80089cbd0e"
+ "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.5.exe",
+ "sha256": "d72da7713204625f087f4ff1ae59d55f6dcaba8ee19cf7003fa2cef48d33a907",
+ "velikost": 12123976,
+ "podpis": "b1aa8b5ea852900a2238f76242cc7998d05c97f3f75048ba436939bd4d7d358b5a970136a668e139978154bacb33e7ed2aa4860f11f0246a8acdbb185f7f8601"
 }
