@@ -1,6 +1,10 @@
 {
- "verze": "0.4.3",
- "datum": "2026-12-14",
- "novinky": "Záloha mimo počítač (flashka, OneDrive), upozornění na nové verze, PIN vedoucího 6 číslic.",
- "odkaz": "https://cisnik-pos.cz/windows.html"
+ "verze": "0.5.0",
+ "datum": "2026-12-19",
+ "novinky": "Aktualizace jedním tlačítkem, QR objednávky ze stolu, export pro účetní (POHODA, Money S3), hlídání storen, záchranný kód pro zapomenutý PIN vedoucího, dotaz na odeslání do kuchyně.",
+ "odkaz": "https://cisnik-pos.cz/windows.html",
+ "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.0.exe",
+ "sha256": "3fc09ed8b0c3da4a45d7a716d868f83fa69e59c1ed547f86de0aaca311171a76",
+ "velikost": 12119010,
+ "podpis": "c02c9382d8cffe927ac1593a58a3325029708e660ef5399f40c4ed139d449b84d36fa6dda293d49c34cd401874f4f26c57ea237851ed00b88fc06333fffd930f"
 }
