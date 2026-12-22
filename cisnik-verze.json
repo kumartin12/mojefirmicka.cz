@@ -1,10 +1,10 @@
 {
- "verze": "0.5.6",
+ "verze": "0.5.7",
  "datum": "2026-12-22",
- "novinky": "Pořadí v menu přetažením (Správa → Menu → Pořadí) – kategorie i produkty, myší i prstem. Na QR kartičkách stolů je výzva „Nejdřív se připojte k Wi-Fi podniku“ a název a heslo Wi-Fi pro hosty.",
+ "novinky": "Bon do kuchyně a na bar se ve výchozím stavu odešle sám, když obsluha odejde od stolu – nic se nezapomene. Změnit to jde v Nastavení (zeptat se / odeslat automaticky / nic). Číšník Lite na telefonech se řídí stejným nastavením.",
  "odkaz": "https://cisnik-pos.cz/windows.html",
- "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.6.exe",
- "sha256": "28faeeb5c107a69778a880f48bea3cae24ac3aec303e3871680435c350e87cda",
- "velikost": 12124375,
- "podpis": "36dd111460098fda9e78e9168fbbdbcf7013a1816d2d7753742601da7cd140bccf89cb3ecee8b633cec3c5e100052a53c29f4896262769c1e64e154725bdae0f"
+ "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.7.exe",
+ "sha256": "6557757f62ed2711839da0b5909dc9931d4d2833a2ca2a5bf90abd0987badecb",
+ "velikost": 12120505,
+ "podpis": "2d691ff547ba8d02f28994d5ae7562a1421de119b3e7a9b5060017ddac00a4acaa8adcb3232b29f93172af1e3940dda8ac85faa761a6705e020afd10cdf4920f"
 }
