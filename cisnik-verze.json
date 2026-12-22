@@ -1,10 +1,10 @@
 {
- "verze": "0.5.5",
- "datum": "2026-12-19",
- "novinky": "Potvrzení při ubrání položky: když obsluha ťukne na mínus, Číšník se zeptá „Ubrat 1× …?“ – omylem se už nic z účtu neubere.",
+ "verze": "0.5.6",
+ "datum": "2026-12-22",
+ "novinky": "Pořadí v menu přetažením (Správa → Menu → Pořadí) – kategorie i produkty, myší i prstem. Na QR kartičkách stolů je výzva „Nejdřív se připojte k Wi-Fi podniku“ a název a heslo Wi-Fi pro hosty.",
  "odkaz": "https://cisnik-pos.cz/windows.html",
- "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.5.exe",
- "sha256": "d72da7713204625f087f4ff1ae59d55f6dcaba8ee19cf7003fa2cef48d33a907",
- "velikost": 12123976,
- "podpis": "b1aa8b5ea852900a2238f76242cc7998d05c97f3f75048ba436939bd4d7d358b5a970136a668e139978154bacb33e7ed2aa4860f11f0246a8acdbb185f7f8601"
+ "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.6.exe",
+ "sha256": "28faeeb5c107a69778a880f48bea3cae24ac3aec303e3871680435c350e87cda",
+ "velikost": 12124375,
+ "podpis": "36dd111460098fda9e78e9168fbbdbcf7013a1816d2d7753742601da7cd140bccf89cb3ecee8b633cec3c5e100052a53c29f4896262769c1e64e154725bdae0f"
 }
