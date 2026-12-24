@@ -1,6 +1,6 @@
 {
- "verze": "0.7.0",
- "datum": "2026-12-09",
- "novinky": "První verze na webu: zkompilovaná pro Windows, licence a upozornění na nové verze. Po dobu testování zdarma a bez licence.",
+ "verze": "0.7.1",
+ "datum": "2026-12-22",
+ "novinky": "Bezpečnostní oprava: přístup z jiných počítačů v síti se řídí skutečnou adresou spojení, podvržená adresa už neprojde. Doporučujeme aktualizovat.",
  "odkaz": "https://mojefirmicka.cz/ubytko.html"
 }

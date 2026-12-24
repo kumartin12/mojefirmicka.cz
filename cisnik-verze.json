@@ -1,10 +1,10 @@
 {
- "verze": "0.5.7",
+ "verze": "0.5.8",
  "datum": "2026-12-22",
- "novinky": "Bon do kuchyně a na bar se ve výchozím stavu odešle sám, když obsluha odejde od stolu – nic se nezapomene. Změnit to jde v Nastavení (zeptat se / odeslat automaticky / nic). Číšník Lite na telefonech se řídí stejným nastavením.",
+ "novinky": "Bezpečnostní oprava: přístup z jiných počítačů v síti se řídí skutečnou adresou spojení, podvržená adresa už neprojde. Doporučujeme aktualizovat.",
  "odkaz": "https://cisnik-pos.cz/windows.html",
- "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.7.exe",
- "sha256": "6557757f62ed2711839da0b5909dc9931d4d2833a2ca2a5bf90abd0987badecb",
- "velikost": 12120505,
- "podpis": "2d691ff547ba8d02f28994d5ae7562a1421de119b3e7a9b5060017ddac00a4acaa8adcb3232b29f93172af1e3940dda8ac85faa761a6705e020afd10cdf4920f"
+ "instalacka": "https://cisnik-pos.cz/soubory/Cisnik-Setup-0.5.8.exe",
+ "sha256": "fb774423d66211635f981f7aa653886db2281aafc8425bf997eec0c02db5c2c5",
+ "velikost": 12125605,
+ "podpis": "27b4822d38afe9e265a2f84279f639a6aec4a46735978d9972e93cf67334a21d57a2572ea9b22a0ad9d595b0cfd87431ce490a93554994d3e0598ab4d74a5d00"
 }

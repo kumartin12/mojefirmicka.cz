@@ -1,10 +1,10 @@
 {
- "verze": "0.4.7",
- "datum": "2026-12-19",
- "novinky": "Účtenka na firmu: u účtenky klepnete na Na firmu, napíšete IČO a odběratel se načte z ARES. Účtenka plátce DPH je pak daňový doklad – zákazník si odečte DPH i nad 10 000 Kč.",
+ "verze": "0.4.8",
+ "datum": "2026-12-22",
+ "novinky": "Bezpečnostní oprava: přístup z jiných počítačů v síti se řídí skutečnou adresou spojení, podvržená adresa už neprojde. Doporučujeme aktualizovat.",
  "odkaz": "https://mojefirmicka.cz/kasa.html",
- "instalacka": "https://mojefirmicka.cz/soubory/FirmickaKasa-Setup-0.4.7.exe",
- "sha256": "389399e1c35054e70b6c859451fb362f1826f4ec07af1d5a9a9f5d71300f3e15",
- "velikost": 14151590,
- "podpis": "771fb947d1dd0c7bb79293abd989c52114865d4e57c251eabc7d04763e02870ea65be562640390a4406dca7cb1e242c5d94b745e6526d29f872d61d7eb34e80c"
+ "instalacka": "https://mojefirmicka.cz/soubory/FirmickaKasa-Setup-0.4.8.exe",
+ "sha256": "3ce57f50603c68e782432ec6b0230e5995066a4bef368e9f6304232d3b2d191b",
+ "velikost": 14160852,
+ "podpis": "80f45942dc232abae4f3f99b60e27960c54af3cd2c0caa020ea1178fd2d7fe27a4d9c9c5f68fd383b1afbf553db4a6bb45ad393a3c269c07f4494598f772cd04"
 }

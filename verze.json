@@ -1,10 +1,10 @@
 {
- "verze": "1.15.3",
- "datum": "2026-12-19",
- "novinky": "Aktualizace jedním tlačítkem: Firmička si příště novou verzi sama stáhne, ověří, zazálohuje data a nainstaluje. Tuto verzi ještě nainstalujte ručně.",
+ "verze": "1.15.4",
+ "datum": "2026-12-22",
+ "novinky": "Bezpečnostní oprava: přístup z jiných počítačů v síti se řídí skutečnou adresou spojení, podvržená adresa už neprojde. Doporučujeme aktualizovat.",
  "odkaz": "https://mojefirmicka.cz/stahnout.html",
- "instalacka": "https://mojefirmicka.cz/soubory/Firmicka-Setup-1.15.3.exe",
- "sha256": "443821ded46913597725f4fef45aa5e99deff7de2f63313cc8719a23f80a43f2",
- "velikost": 17325902,
- "podpis": "98ee88381164f5576bb3fe26a7eaf2ce458f00cd8131bb4746dc3de198428af9adfa70f1be193f05a13aa0ccc016df4a09d3402d4d8e7fc45248cc97c4bd5006"
+ "instalacka": "https://mojefirmicka.cz/soubory/Firmicka-Setup-1.15.4.exe",
+ "sha256": "0a0974d6497c8741e02432422b7d1506b89a9175b3f68ace3f4f7580ec3fe5f8",
+ "velikost": 17329770,
+ "podpis": "c8291560af331c73f3c8a583d9de7f77be56fceb89104668ca9bf2dc255a70cbf256bbd931f1beae0c667aa88d3ba71f2297a737916c4ad1c4e4da91e6711501"
 }
