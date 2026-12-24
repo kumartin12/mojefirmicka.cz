@@ -441,3 +441,14 @@ footer .foot-links a { color: var(--muted); }
 }
 /* tlačítko v hlavičce („Stáhnout Kasu“) se nezalamuje ani se 4 programy v přepínači */
 .top .btn { white-space: nowrap; }
+/* pět programů (+ EET Pokladna): na mobilu mřížka 2×2 + poslední přes celou šířku; na středních šířkách jen ikony u nevybraných */
+@media (max-width: 600px) { .top nav.apps .app:last-child:nth-child(odd) { grid-column: span 2; } }
+.top nav.apps .app span { display: none; } .top nav.apps .app { grid-template-rows: auto; padding-right: 12px; } .top nav.apps .app img { grid-row: auto; }
+.top nav:not(.apps):has(a:nth-child(5)) { display: none; }   /* pět programů + dlouhé menu se do 1160 px nevejdou – témata jsou v patičce */
+@media (max-width: 1000px) and (min-width: 601px) {
+  .top nav.apps { display: grid; grid-template-columns: repeat(3, auto); gap: 2px; }
+  .top nav.apps .app { justify-content: start; }
+  .top nav.apps .app:not([aria-current]) b::after { content: none; }
+}
+@media (max-width: 1000px) and (min-width: 601px) { .top .wrap { gap: 12px; } .top nav.apps .app { padding: 5px 9px 5px 6px; column-gap: 6px; } }
+@media (max-width: 1500px) { .top nav:not(.apps) { display: none; } .top .theme { margin-left: auto; } }
