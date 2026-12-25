@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="styles.css?v=20261224a">
+<link rel="stylesheet" href="styles.css?v=20261225a">
 <script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Firmička Kasa", "description": "Jednoduchá pokladna s EET 2.0: rychlé položky, platba hotově, kartou i QR, slevy, storno, prodavači s PINem, uzávěrka a export pro účetní.", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11, macOS, Linux", "url": "https://mojefirmicka.cz/kasa.html", "image": "https://mojefirmicka.cz/img/kasa-prodej.webp", "inLanguage": "cs", "downloadUrl": "https://mojefirmicka.cz/kasa.html#stahnout", "softwareVersion": "0.4.8"}</script>
 </head>
@@ -20,7 +20,7 @@
 
 <header class="top">
   <div class="wrap">
-    <nav class="apps" aria-label="Naše programy"><a class="app" href="./"><img src="icon.svg" alt=""><b>Firmička</b><span>faktury, sklad, zakázky</span></a><a class="app" href="kasa.html" aria-current="true"><img src="img/kasa-icon.svg" alt=""><b>Kasa</b><span>jednoduchá pokladna</span></a><a class="app" href="ubytko.html"><img src="img/ubytko-icon.svg" alt=""><b>MojeUbytko</b><span>penziony a ubytování</span></a><a class="app" href="eet-pokladna.html"><img src="img/eetp-icon.svg" alt=""><b>EET Pokladna</b><span>pokladna do mobilu</span></a><a class="app" href="https://cisnik-pos.cz/"><img src="img/cisnik-icon.svg" alt=""><b>Číšník POS</b><span>hospody a restaurace</span></a></nav>
+    <nav class="apps" aria-label="Naše programy"><a class="app" href="./"><img src="icon.svg" alt=""><b>Firmička</b><span>faktury, sklad, zakázky</span></a><a class="app" href="kasa.html" aria-current="true"><img src="img/kasa-icon.svg" alt=""><b>Kasa<i class="dev" title="počítač"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></i></b><span>jednoduchá pokladna</span></a><a class="app" href="ubytko.html"><img src="img/ubytko-icon.svg" alt=""><b>MojeUbytko</b><span>penziony a ubytování</span></a><a class="app" href="eet-pokladna.html"><img src="img/eetp-icon.svg" alt=""><b>EET Pokladna<i class="dev" title="mobil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></i></b><span>pokladna do mobilu</span></a><a class="app" href="https://cisnik-pos.cz/"><img src="img/cisnik-icon.svg" alt=""><b>Číšník POS</b><span>hospody a restaurace</span></a></nav>
     <nav>
       <a href="#prohlidka">Prohlídka</a>
       <a href="#co-umi">Co umí</a>
@@ -37,10 +37,10 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="eyebrow">Pro prodejny, kavárny a služby <span class="beta">zdarma po dobu testování</span></p>
+      <p class="eyebrow">Pokladna k pultu · pro prodejny, kavárny a služby <span class="beta">zdarma po dobu testování</span></p>
       <a class="eet-ready" href="#eet" title="Evidence tržeb podle zákona č. 180/2026 Sb."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><b>EET 2.0 ready</b><span>připraveno na evidenci tržeb od 1.&nbsp;1.&nbsp;2027</span></a>
       <h1>Firmička Kasa. <em>Účtenka za pár vteřin.</em></h1>
-      <p class="lead">Jednoduchá pokladna, která běží u vás v počítači nebo na tabletu. Ťuknete na položku nebo napíšete cenu, vyberete hotově, kartou nebo QR a je hotovo. Tržbu pošle do EET, vytiskne účtenku a večer vám dá uzávěrku i podklady pro účetní.</p>
+      <p class="lead">Jednoduchá pokladna k pultu, která běží u vás v počítači. Další pokladnou může být tablet nebo mobil ve stejné Wi‑Fi. Ťuknete na položku nebo napíšete cenu, vyberete hotově, kartou nebo QR a je hotovo. Tržbu pošle do EET, vytiskne účtenku a večer vám dá uzávěrku i podklady pro účetní.</p>
       <div class="os" aria-label="Funguje na Windows, Macu a Linuxu">
         <span class="os-lbl">Funguje na</span>
         <a class="os-chip" href="#stahnout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><b>Windows</b><span>10 a 11</span></a>
@@ -74,6 +74,13 @@
     <p><b>EET 2.0 je v Kase hotové.</b> Od 1. 1. 2027 se musí evidovat každá platba hotově, kartou i QR kódem.
     Kasa tržbu pošle Finanční správě sama a potvrzovací kód vytiskne na účtenku. Když vypadne internet, prodáváte dál –
     tržby se odešlou dodatečně a neodeslané si můžete stáhnout do tabulky. Stačí nahrát pokladní certifikát z MOJE daně.</p>
+  </div>
+</section>
+<section class="sec which" aria-label="Kterou pokladnu vybrat">
+  <div class="wrap">
+    <h2>Kterou pokladnu vybrat?</h2>
+    <p class="which-lead">Obě umí EET 2.0. Liší se tím, kde prodáváte.</p>
+    <div class="which-grid"><div class="which-card on"><div class="which-top"><span class="which-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><div><b>Firmička Kasa</b><small>pokladna k pultu</small></div><span class="here">Jste tady</span></div><ul><li>prodejna, kavárna, kadeřnictví, stánek</li><li>program v počítači (Windows, Mac, Linux)</li><li>tablety a mobily ve stejné Wi‑Fi jako další pokladny</li><li>zdarma po dobu testování</li></ul></div><div class="which-card"><div class="which-top"><span class="which-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span><div><b>EET Pokladna</b><small>pokladna do mobilu</small></div></div><ul><li>řemeslníci a služby u zákazníka</li><li>samostatná appka v telefonu (iPhone, iPad, Android)</li><li>funguje kdekoli na mobilní data</li><li>doklad jako PDF nebo z mini tiskárny</li></ul><a class="more" href="eet-pokladna.html">Na EET Pokladnu →</a></div></div>
   </div>
 </section>
 
