@@ -18,6 +18,10 @@
   .phone img.p916 { aspect-ratio: 9 / 16; }
   .files .file .num { font-family: var(--display); font-weight: 800; font-size: 28px; line-height: 1; opacity: .5; }
   @media (max-width: 760px) { .hero .phones .phone { width: 62%; max-width: 250px; } }
+.promo-video { max-width: 960px; margin-top: 8px; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); background: #000; }
+.promo-video video { display: block; width: 100%; aspect-ratio: 16 / 9; }
+.promo-note { color: var(--muted); font-size: 14px; margin-top: 10px; }
+@media (max-width: 700px) { .promo-video { max-width: 420px; margin-inline: auto; } .promo-video video { aspect-ratio: 9 / 16; } .promo-note { text-align: center; } }
 </style>
 <script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "sameAs": "https://apps.apple.com/cz/app/eet-pokladna/id6779344377?l=cs", "name": "EET Pokladna pro řemeslníky", "description": "Pokladna s EET 2.0 do telefonu pro řemeslníky, opraváře a služby v terénu: vlastní ceník, doklad jako PDF, platba hotově, kartou i převodem, přehledy tržeb.", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS, iPadOS, Android 8.0+", "url": "https://mojefirmicka.cz/eet-pokladna.html", "image": "https://mojefirmicka.cz/img/eetp-doklad.webp", "inLanguage": "cs", "installUrl": "https://play.google.com/store/apps/details?id=cz.kucik.eetpokladna"}</script>
@@ -148,6 +152,30 @@
       <div class="phone"><img class="p916 zoom" src="img/eetp-doklad.webp" width="540" height="960" alt="Účtenka s potvrzením EET a potvrzovacím kódem, tlačítka tisk a sdílet" loading="lazy"></div>
       <div class="phone"><img class="p916 zoom" src="img/eetp-prehled.webp" width="540" height="960" alt="Přehledy: celkové tržby, počet prodejů, uzávěrka podle hotovosti a karty" loading="lazy"></div>
     </div>
+  </div>
+</section>
+
+<section class="sec" id="video">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Video</p>
+      <h2>EET Pokladna za 35 vteřin</h2>
+    </div>
+    <div class="promo-video">
+      <video id="promo" controls playsinline preload="none" poster="video/eet-pokladna.jpg" aria-label="Ukázka aplikace EET Pokladna (35 s)">
+        <source src="video/eet-pokladna.mp4" type="video/mp4">
+      </video>
+    </div>
+    <p class="promo-note">Ukázka verze pro Android. Na účtence je testovací prostředí EET Finanční správy.</p>
+    <script>
+      // Na mobilu verze na výšku.
+      if (matchMedia('(max-width: 700px)').matches) {
+        var v = document.getElementById('promo');
+        v.poster = 'video/eet-pokladna-mobil.jpg';
+        v.querySelector('source').src = 'video/eet-pokladna-mobil.mp4';
+        v.load();
+      }
+    </script>
   </div>
 </section>
 
